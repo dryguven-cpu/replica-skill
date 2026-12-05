@@ -11,10 +11,17 @@
         "source": "github",
         "repo": "google/elephant-goldfish-model"
       }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
     }
   },
   "enabledPlugins": {
     "humanizer@humanizer": true,
-    "egm@egm": true
+    "egm@egm": true,
+    "impeccable@impeccable": true
   }
 }
