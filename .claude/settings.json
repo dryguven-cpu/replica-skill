@@ -17,11 +17,18 @@
         "source": "github",
         "repo": "pbakaus/impeccable"
       }
+    },
+    "graphify": {
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify"
+      }
     }
   },
   "enabledPlugins": {
     "humanizer@humanizer": true,
     "egm@egm": true,
-    "impeccable@impeccable": true
+    "impeccable@impeccable": true,
+    "graphify@graphify": true
   }
 }
