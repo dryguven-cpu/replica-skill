@@ -5,9 +5,16 @@
         "source": "github",
         "repo": "blader/humanizer"
       }
+    },
+    "egm": {
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model"
+      }
     }
   },
   "enabledPlugins": {
-    "humanizer@humanizer": true
+    "humanizer@humanizer": true,
+    "egm@egm": true
   }
 }
