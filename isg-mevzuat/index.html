@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İSG mevzuat rehberi</title>
+<meta name="claude:search" content="Türkiye iş sağlığı ve güvenliği mevzuatı için bir rehber ve yükümlülük hesaplayıcısı. Tehlike sınıfı ve çalışan sayısı girilince işyeri hekimi ve iş güvenliği uzmanı süreleri, eğitim, sağlık muayenesi ve risk değerlendirmesi periyotları hesaplanır. 6331 sayılı kanun ve yönetmelikler aranabilir listede yer alır. Sarı-siyah uyarı levhası görünümünde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mut:light-dark(#555,#aaa);--line:light-dark(#ddd,#2c2c2c);--y:#ffcc00;--r:#e4002b;--card:light-dark(#f6f6f6,#181818)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,6vw,52px)}h2{font-size:clamp(26px,4vw,36px);margin-bottom:16px}
+header{background:var(--y);color:#111;border-bottom:10px solid #111;padding:28px 0 22px}
+header p{margin:8px 0 0;max-width:62ch}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+nav a{color:#111;font-weight:600;text-decoration:none;border:2px solid #111;padding:8px 14px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:#111;color:var(--y)}
+section{padding:36px 0;border-bottom:1px solid var(--line)}
+.calc{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:28px}
+@media(max-width:800px){.calc{grid-template-columns:minmax(0,1fr)}}
+label{font-weight:600;display:block;margin:14px 0 6px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:2px solid var(--ink)}
+.seg button{font:600 15px Archivo,sans-serif;min-height:48px;border:0;background:transparent;color:var(--ink);cursor:pointer;padding:6px}
+.seg button+button{border-left:2px solid var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+input,select{font:16px Archivo,sans-serif;width:100%;min-height:48px;padding:8px 12px;border:2px solid var(--ink);background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+.hint{color:var(--mut);font-size:14px;margin-top:10px}
+.res{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.c{background:var(--card);padding:16px;border-top:4px solid var(--ink)}
+.c.k{border-top-color:var(--r)}
+.c b{display:block;font-size:14px;color:var(--mut);font-weight:600}
+.c strong{display:block;font-family:Archivo,sans-serif;font-stretch:112%;font-weight:800;font-size:26px;line-height:1.1;margin:6px 0}
+.c span{font-size:14px;color:var(--mut)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.tools input{flex:1 1 260px}.tools select{flex:0 1 240px;width:auto}
+ul.law{list-style:none;padding:0;margin:0;display:grid;gap:0}
+ul.law li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:center}
+ul.law a{color:var(--ink);font-weight:600}
+ul.law small{color:var(--mut);font-size:14px;grid-column:1}
+.tag{font-size:13px;border:1px solid var(--line);padding:2px 8px;white-space:nowrap;grid-row:1/3;grid-column:2}
+@media(max-width:600px){.tag{grid-row:auto;grid-column:1;justify-self:start}}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mut)}
+td:first-child{font-weight:600}
+.warn{background:#111;color:#fff;padding:20px 0;font-size:14px}
+.warn a{color:var(--y)}
+.empty{color:var(--mut);padding:14px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:400;color:var(--mut)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header><div class="w">
+<h1>İş sağlığı ve güvenliği mevzuat rehberi</h1>
+<p>Tehlike sınıfınızı ve çalışan sayınızı girin; 6331 sayılı Kanun ve yönetmeliklere göre yükümlülükleriniz anında listelensin.</p>
+<nav><a href="#hesapla">Yükümlülük hesapla</a><a href="#mevzuat">Mevzuat listesi</a><a href="#periyot">Periyot tablosu</a></nav>
+</div></header>
+
+<section id="hesapla"><div class="w calc">
+<div>
+<h2>Yükümlülük hesapla</h2>
+<label id="lt">Tehlike sınıfı</label>
+<div class="seg" role="group" aria-labelledby="lt">
+<button data-s="az" aria-pressed="false">Az tehlikeli</button>
+<button data-s="teh" aria-pressed="true">Tehlikeli</button>
+<button data-s="cok" aria-pressed="false">Çok tehlikeli</button>
+</div>
+<label for="n">Çalışan sayısı</label>
+<input id="n" type="number" min="1" max="100000" value="120" inputmode="numeric">
+<p class="hint">Tehlike sınıfı, SGK işyeri NACE koduna göre İşyeri Tehlike Sınıfları Tebliği'nden belirlenir.</p>
+</div>
+<div class="res" id="res" aria-live="polite"></div>
+</div></section>
+
+<section id="mevzuat"><div class="w">
+<h2>Mevzuat listesi</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Ara: gürültü, kurul, eğitim…" aria-label="Mevzuatta ara">
+<select id="cat" aria-label="Kategori"></select>
+</div>
+<ul class="law" id="list"></ul>
+</div></section>
+
+<section id="periyot"><div class="w">
+<h2>Periyotlar tehlike sınıfına göre değişir</h2>
+<table class="stack">
+<thead><tr><th>Yükümlülük</th><th>Az tehlikeli</th><th>Tehlikeli</th><th>Çok tehlikeli</th></tr></thead>
+<tbody id="per"></tbody>
+</table>
+</div></section>
+
+<div class="warn"><div class="w">
+Bu rehber bilgilendirme amaçlıdır, hukuki görüş değildir. Değerler bilinen son metinlere göre hazırlanmıştır; yönetmeliklerde sonradan değişiklik olabilir. Uygulamadan önce güncel metni <a href="https://www.mevzuat.gov.tr">mevzuat.gov.tr</a> ve <a href="https://www.csgb.gov.tr">ÇSGB</a> üzerinden doğrulayın. İdari para cezaları her yıl yeniden değerleme oranıyla güncellenir.
+</div></div>
+
+<script>{
+const S={az:'Az tehlikeli',teh:'Tehlikeli',cok:'Çok tehlikeli'};
+// İSG Hizmetleri Yön. md.12: dk/çalışan/ay ve tam gün eşiği
+const R={
+ hek:{az:[5,2000],teh:[10,1000],cok:[15,750]},
+ igu:{az:[10,1000],teh:[20,500],cok:[40,250]},
+ egt:{az:[8,3],teh:[12,2],cok:[16,1]},
+ mua:{az:5,teh:3,cok:1},
+ risk:{az:6,teh:4,cok:2},
+ ilk:{az:20,teh:15,cok:10},
+ des:{az:50,teh:30,cok:10},
+ sinif:{az:'C (veya B, A)',teh:'B (veya A)',cok:'A'}
+};
+const fmt=x=>x.toLocaleString('tr-TR');
+function sure(per,thr,n){
+ const tam=Math.floor(n/thr),kalan=(n%thr)*per;
+ if(!tam)return{v:fmt(per*n)+' dk/ay',d:'≈ '+fmt(Math.round(per*n/6)/10)+' saat/ay'};
+ return{v:tam+' tam zamanlı',d:kalan?'+ '+fmt(kalan)+' dk/ay ek süre':'Her '+fmt(thr)+' çalışan için 1 tam zamanlı'};
+}
+function temsilci(n){return n<2?0:n<50?1:n<=100?2:n<=500?3:n<=1000?4:n<=2000?5:6}
+function calc(s,n){
+ const h=sure(...R.hek[s],n),g=sure(...R.igu[s],n),[es,ey]=R.egt[s];
+ const out=[
+  {k:1,b:'İşyeri hekimi',v:h.v,d:h.d},
+  {k:1,b:'İş güvenliği uzmanı',v:g.v,d:g.d+' · '+R.sinif[s]+' sınıfı belge'},
+  {b:'Diğer sağlık personeli',v:s==='cok'&&n>=10?sure(10,1000,n).v:'Zorunlu değil',d:s==='cok'?'Çok tehlikelide 10+ çalışanda 10 dk/çalışan/ay':'Yalnız çok tehlikeli sınıfta aranır'},
+  {b:'Temel İSG eğitimi',v:'En az '+es+' saat',d:ey===1?'Yılda en az bir kez tekrar':ey+' yılda bir tekrar'},
+  {b:'Periyodik sağlık muayenesi',v:R.mua[s]===1?'Yılda bir':R.mua[s]+' yılda bir',d:'En geç; işyeri hekimi daha sık isteyebilir'},
+  {b:'Risk değerlendirmesi yenileme',v:R.risk[s]+' yılda bir',d:'Değişiklik, kaza veya meslek hastalığında hemen'},
+  {b:'Acil durum planı yenileme',v:R.risk[s]+' yılda bir',d:'Tatbikat yılda en az bir kez'},
+  {b:'İlkyardımcı',v:Math.ceil(n/R.ilk[s])+' kişi',d:'Her '+R.ilk[s]+' çalışana 1 sertifikalı ilkyardımcı'},
+  {b:'Acil durum destek elemanı',v:Math.ceil(n/R.des[s])+' kişi / ekip',d:'Söndürme, kurtarma-tahliye, koruma ekiplerinin her biri için'},
+  {b:'Çalışan temsilcisi',v:temsilci(n)?temsilci(n)+' kişi':'Gerekmez',d:'Baş temsilci, temsilciler arasından seçilir'},
+  {b:'İSG kurulu',v:n>=50?'Kurulmalı':'Gerekmez',d:'50+ çalışan ve 6 aydan uzun süren sürekli işler'},
+  {b:'Hizmeti işveren üstlenebilir mi?',v:(s==='az'&&n<50)||(s==='teh'&&n<10)?'Evet':'Hayır',d:'Az tehlikelide 50, tehlikelide 10 çalışandan az ise ve eğitimi alırsa'}
+ ];
+ return out;
+}
+// self-check
+console.assert(sure(15,750,800).v==='1 tam zamanlı'&&sure(15,750,800).d==='+ 750 dk/ay ek süre','hekim tam zaman');
+console.assert(sure(5,2000,100).v==='500 dk/ay','hekim dk');
+console.assert(temsilci(49)===1&&temsilci(50)===2&&temsilci(2001)===6,'temsilci');
+
+let s='teh';
+const nEl=document.getElementById('n'),res=document.getElementById('res');
+function draw(){
+ const n=Math.max(1,Math.min(100000,parseInt(nEl.value,10)||1));
+ res.innerHTML=calc(s,n).map(c=>`<div class="c${c.k?' k':''}"><b>${c.b}</b><strong>${c.v}</strong><span>${c.d}</span></div>`).join('');
+ try{localStorage.setItem('isg',JSON.stringify({s,n}))}catch(e){}
+}
+try{const v=JSON.parse(localStorage.getItem('isg'));if(v&&S[v.s]){s=v.s;nEl.value=v.n}}catch(e){}
+const btns=document.querySelectorAll('.seg button');
+const setS=x=>{s=x;btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===s));draw()};
+btns.forEach(b=>b.onclick=()=>setS(b.dataset.s));
+nEl.oninput=draw;setS(s);
+
+// Mevzuat: [ad, kategori, Resmî Gazete tarihi/sayısı, not]
+const L=[
+ ['6331 sayılı İş Sağlığı ve Güvenliği Kanunu','Kanun','30.06.2012 / 28339','Temel kanun; işveren ve çalışan yükümlülükleri, idari para cezaları'],
+ ['4857 sayılı İş Kanunu','Kanun','10.06.2003 / 25134','Çalışma süreleri, gece çalışması, kadın ve çocuk işçiler'],
+ ['5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu','Kanun','16.06.2006 / 26200','İş kazası ve meslek hastalığı bildirimi (3 iş günü)'],
+ ['İş Sağlığı ve Güvenliği Hizmetleri Yönetmeliği','Temel yönetmelik','29.12.2012 / 28512','İSG profesyonellerinin çalışma süreleri, OSGB'],
+ ['İşyeri Hekimi ve Diğer Sağlık Personelinin Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik','Temel yönetmelik','20.07.2013 / 28713','İşyeri hekimi görevleri, sağlık gözetimi'],
+ ['İş Güvenliği Uzmanlarının Görev, Yetki, Sorumluluk ve Eğitimleri Hakkında Yönetmelik','Temel yönetmelik','29.12.2012 / 28512','A, B, C sınıfı belgeler'],
+ ['İş Sağlığı ve Güvenliği Risk Değerlendirmesi Yönetmeliği','Temel yönetmelik','29.12.2012 / 28512','Risk değerlendirme ekibi ve yenileme süreleri'],
+ ['Çalışanların İş Sağlığı ve Güvenliği Eğitimlerinin Usul ve Esasları Hakkında Yönetmelik','Temel yönetmelik','15.05.2013 / 28648','Eğitim konuları ve süreleri'],
+ ['İş Sağlığı ve Güvenliği Kurulları Hakkında Yönetmelik','Temel yönetmelik','18.01.2013 / 28532','50+ çalışanlı işyerlerinde kurul'],
+ ['İşyerlerinde Acil Durumlar Hakkında Yönetmelik','Temel yönetmelik','18.06.2013 / 28681','Acil durum planı, destek elemanları, tatbikat'],
+ ['İşyeri Tehlike Sınıfları Tebliği','Temel yönetmelik','26.12.2012 / 28509','NACE koduna göre tehlike sınıfı'],
+ ['İş Sağlığı ve Güvenliği ile İlgili Çalışan Temsilcisinin Nitelikleri ve Seçilme Usul ve Esaslarına İlişkin Tebliğ','Temel yönetmelik','18.01.2013 / 28532','Temsilci sayısı ve seçimi'],
+ ['İlkyardım Yönetmeliği','Sağlık','29.07.2015 / 29429','İlkyardımcı sayısı ve eğitim'],
+ ['Gebe veya Emziren Kadınların Çalıştırılma Şartlarıyla Emzirme Odaları ve Çocuk Bakım Yurtlarına Dair Yönetmelik','Özel gruplar','16.08.2013 / 28737',''],
+ ['Çocuk ve Genç İşçilerin Çalıştırılma Usul ve Esasları Hakkında Yönetmelik','Özel gruplar','06.04.2004 / 25425',''],
+ ['Ağır ve Tehlikeli İşlerde Çalıştırılacakların Mesleki Eğitimlerine Dair Tebliğ','Özel gruplar','13.07.2013 / 28706','Mesleki yeterlilik belgesi'],
+ ['Kişisel Koruyucu Donanımların İşyerlerinde Kullanılması Hakkında Yönetmelik','Ekipman ve işyeri','02.07.2013 / 28695','KKD seçimi ve kullanımı'],
+ ['İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği','Ekipman ve işyeri','25.04.2013 / 28628','Periyodik kontroller'],
+ ['İşyeri Bina ve Eklentilerinde Alınacak Sağlık ve Güvenlik Önlemlerine İlişkin Yönetmelik','Ekipman ve işyeri','17.07.2013 / 28710',''],
+ ['Sağlık ve Güvenlik İşaretleri Yönetmeliği','Ekipman ve işyeri','11.09.2013 / 28762','Levha renkleri ve işaretler'],
+ ['Ekranlı Araçlarla Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik','Ekipman ve işyeri','16.04.2013 / 28620','Ofis çalışanları'],
+ ['Elle Taşıma İşleri Yönetmeliği','Ekipman ve işyeri','24.07.2013 / 28717',''],
+ ['Gürültü ile İlgili Risklerden Çalışanların Korunmasına Dair Yönetmelik','Fiziksel ve kimyasal etkenler','28.07.2013 / 28721','80 / 85 / 87 dB(A) değerleri'],
+ ['Titreşim ile İlgili Risklerden Çalışanların Korunmasına Dair Yönetmelik','Fiziksel ve kimyasal etkenler','22.08.2013 / 28743',''],
+ ['Kimyasal Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik','Fiziksel ve kimyasal etkenler','12.08.2013 / 28733',''],
+ ['Kanserojen veya Mutajen Maddelerle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik','Fiziksel ve kimyasal etkenler','06.08.2013 / 28730',''],
+ ['Biyolojik Etkenlere Maruziyet Risklerinin Önlenmesi Hakkında Yönetmelik','Fiziksel ve kimyasal etkenler','15.06.2013 / 28678','Sağlık çalışanları, laboratuvarlar'],
+ ['Asbestle Çalışmalarda Sağlık ve Güvenlik Önlemleri Hakkında Yönetmelik','Fiziksel ve kimyasal etkenler','25.01.2013 / 28539',''],
+ ['Tozla Mücadele Yönetmeliği','Fiziksel ve kimyasal etkenler','05.11.2013 / 28812',''],
+ ['Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği','Sektörel','05.10.2013 / 28786','İnşaat, SGP koordinatörü'],
+ ['Büyük Endüstriyel Kazaların Önlenmesi ve Etkilerinin Azaltılması Hakkında Yönetmelik','Sektörel','02.03.2019 / 30702','Seveso kapsamındaki kuruluşlar'],
+ ['Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği','Sektörel','19.09.2013 / 28770','']
+];
+const cats=['Tümü',...new Set(L.map(x=>x[1]))];
+const cat=document.getElementById('cat'),q=document.getElementById('q'),list=document.getElementById('list');
+cat.innerHTML=cats.map(c=>`<option>${c}</option>`).join('');
+const norm=t=>t.toLocaleLowerCase('tr-TR');
+function drawL(){
+ const t=norm(q.value.trim()),c=cat.value;
+ const r=L.filter(x=>(c==='Tümü'||x[1]===c)&&(!t||norm(x.join(' ')).includes(t)));
+ list.innerHTML=r.length?r.map(([a,k,rg,nt])=>`<li><a href="https://www.google.com/search?q=${encodeURIComponent('site:mevzuat.gov.tr "'+a+'"')}">${a}</a><small>Resmî Gazete ${rg}${nt?' · '+nt:''}</small><span class="tag">${k}</span></li>`).join(''):'<li class="empty">Sonuç yok. Başka bir kelime deneyin.</li>';
+}
+q.oninput=cat.onchange=drawL;drawL();
+
+const P=[
+ ['İşyeri hekimi süresi','5 dk/çalışan/ay','10 dk/çalışan/ay','15 dk/çalışan/ay'],
+ ['Tam zamanlı hekim eşiği','2000 çalışan','1000 çalışan','750 çalışan'],
+ ['İş güvenliği uzmanı süresi','10 dk/çalışan/ay','20 dk/çalışan/ay','40 dk/çalışan/ay'],
+ ['Tam zamanlı uzman eşiği','1000 çalışan','500 çalışan','250 çalışan'],
+ ['Uzman belge sınıfı','C, B veya A','B veya A','A'],
+ ['Temel İSG eğitimi','8 saat, 3 yılda bir','12 saat, 2 yılda bir','16 saat, yılda bir'],
+ ['Periyodik sağlık muayenesi','5 yılda bir','3 yılda bir','Yılda bir'],
+ ['Risk değerlendirmesi','6 yılda bir','4 yılda bir','2 yılda bir'],
+ ['Acil durum planı','6 yılda bir','4 yılda bir','2 yılda bir'],
+ ['İlkyardımcı','Her 20 çalışana 1','Her 15 çalışana 1','Her 10 çalışana 1'],
+ ['Destek elemanı (ekip başına)','Her 50 çalışana 1','Her 30 çalışana 1','Her 10 çalışana 1']
+];
+document.getElementById('per').innerHTML=P.map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+}</script>
+</body>
+</html>
